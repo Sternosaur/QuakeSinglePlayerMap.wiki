@@ -1,4 +1,9 @@
-The stage was made in Grid 16, with each Cube counting as 1 Quake Unit.
+In order to get the metrics for my map, I created a testing room which is made up of Grid 16 blocks, with each block counting as 1 Quake Unit.
+
+<br/>
+    <p align="center">
+  <img width="1568" height="771" src="https://github.com/Sternosaur/QuakeSinglePlayerMap/blob/main/Images/testingimage.png">
+</p>
 
 8 Quake units is the narrowest path I'd want to use.
 
