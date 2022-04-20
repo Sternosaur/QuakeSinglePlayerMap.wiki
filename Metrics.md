@@ -2,7 +2,7 @@ In order to get the metrics for my map, I created a testing room which is made u
 
 <br/>
     <p align="center">
-  <img width="1568" height="771" src="https://github.com/Sternosaur/QuakeSinglePlayerMap/blob/main/Images/testingimage.png">
+  <img width="1281" height="838" src="https://github.com/Sternosaur/QuakeSinglePlayerMap/blob/main/Images/testingarea.png">
 </p>
 
 8 Quake units is the narrowest path I'd want to use.
