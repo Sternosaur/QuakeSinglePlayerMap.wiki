@@ -17,9 +17,3 @@ I think the map looks good and feels compotent in terms of spacing and aeshtetic
 
 Playtest Person 5
 The map is a bit big but its encourages exploration, you have lots of opportunities for secrets and whatnot. The boss is a bit hard to play as I keep running out of ammo for all my guns before even reaching him. I also keep sliding off the blocks so platforming is a bit difficult for me. Maybe slightly wider blocks and more ammo but all else is good. Nice work. 
-
-
-
-
-Create a subheading for a summary of your takeaways. Add a bulleted / numbered list of takeaways. What do you think the biggest priorities are? What will you be sure to address that came up in playtesting?
-Submission
