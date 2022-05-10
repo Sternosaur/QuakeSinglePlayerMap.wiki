@@ -1,6 +1,8 @@
 Welcome to our Wiki!  Please check out our most recent additions:
 
-- [Metrics](https://github.com/Sternosaur/QuakeSinglePlayerMap/wiki/Metrics)
+- [Iteration](https://github.com/Sternosaur/QuakeSinglePlayerMap/wiki/Iteration)
+
+- [Lighting and Textures](https://github.com/Sternosaur/QuakeSinglePlayerMap/wiki/Lighting-and-Textures)
 
 
 
