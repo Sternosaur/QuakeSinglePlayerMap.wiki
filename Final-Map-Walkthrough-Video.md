@@ -1,0 +1,3 @@
+In this latest version I've finished texturing and adding in the library, the jail cells, the rocks, the basement, and the main underground passageway that features a little taste of what's to come for my Escape From Monster Kingdom single player map. I'm happy with several things about this map, and other things I can already tell I'd like to change or scrap altogether to the point where a lot of the later half won't resemble what I currently have, so in the meantime enjoy this legacy build of my first attempt at a single player level as Version 1.
+
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=pGrw2WP6rVc)](https://youtu.be/pGrw2WP6rVc)
